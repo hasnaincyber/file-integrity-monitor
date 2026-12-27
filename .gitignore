@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+!sample*.log
+security_report.txt
+baseline.json
+.DS_Store
