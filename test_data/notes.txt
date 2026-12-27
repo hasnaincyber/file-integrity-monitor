@@ -1,0 +1,4 @@
+SOC training notes (fictional)
+- Review authentication logs daily.
+- Escalate repeated failed logins for investigation.
+- Keep baselines of important files.

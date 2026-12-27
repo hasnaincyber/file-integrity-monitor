@@ -1,0 +1,4 @@
+# Fictional sample configuration - safe test data
+app_name = demo-portal
+environment = training
+log_level = info

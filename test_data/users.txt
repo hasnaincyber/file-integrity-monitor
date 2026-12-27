@@ -1,0 +1,4 @@
+Fictional sample users (training data only)
+hasnain - student
+student1 - student
+analyst1 - soc trainee
